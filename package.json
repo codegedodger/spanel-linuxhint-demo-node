@@ -1,0 +1,26 @@
+{
+  "name": "spanel-linuxhint-demo-node",
+  "version": "1.0.0",
+  "description": "Node.js production deployment demo for LinuxHint's ScalaHosting SPanel course",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codegedodger/spanel-linuxhint-demo-node.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/codegedodger/spanel-linuxhint-demo-node/issues"
+  },
+  "homepage": "https://github.com/codegedodger/spanel-linuxhint-demo-node#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

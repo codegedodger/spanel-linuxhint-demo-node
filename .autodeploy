@@ -1,0 +1,4 @@
+#!/bin/bash
+set -e
+npm ci --omit=dev
+echo "Dependencies installed. Restart the application in NodeJS Manager."
